@@ -17,7 +17,16 @@ const userSchema = new mongoose.Schema({
         type:String,
         enum:["Seller","Buyer"],
         required : true,
+        default : "Buyer",
     },
+
+    phone :{
+        type : String,
+    },
+    
+
+
+
     cart : [
         {
             type :mongoose.Schema.Types.ObjectId,
